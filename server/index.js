@@ -26,7 +26,7 @@ if (existsSync(envPath)) {
   }
 }
 
-const port = Number(process.env.ORDER_API_PORT || 8787);
+const port = Number(process.env.PORT || process.env.ORDER_API_PORT || 8787);
 const razorpayKeyId = process.env.RAZORPAY_KEY_ID;
 const razorpayKeySecret = process.env.RAZORPAY_KEY_SECRET;
 
@@ -667,4 +667,4 @@ const server = createServer(async (req, res) => {
   }
 });
 
-server.listen(port, '127.0.0.1', () => console.log(`SMART DINE database API listening on port ${port}`));
+server.listen(port, '0.0.0.0', () => console.log(`SMART DINE database API listening on port ${port}`));
