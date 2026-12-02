@@ -1,0 +1,11 @@
+.topbar-actions{display:flex;align-items:center;gap:9px}
+.admin-login-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;padding:0 11px;border:1px solid #eadfce;border-radius:10px;background:#fffdf9;color:#6d5140;font-size:10px;font-weight:750;white-space:nowrap;transition:background .18s,border-color .18s,color .18s}
+.admin-login-link:hover{border-color:#efc88e;background:#fff5e5;color:#b65b0b}
+.auth-switch{margin:18px 0 8px;color:#82796e;text-align:center;font-size:11px}
+.auth-switch button{padding:0;border:0;background:none;color:#b65b0b;font-size:11px;font-weight:800}
+.auth-switch button:hover{text-decoration:underline}
+.auth-notice{margin:12px 0;padding:12px;border:1px solid #cfe2c8;border-radius:10px;background:#f3f8ef;color:#486b3e;font-size:11px;line-height:1.5;overflow-wrap:anywhere}
+.auth-notice p{margin:0 0 6px}
+.auth-notice code{font-size:10px}
+.login-card .primary-btn:disabled{cursor:wait;opacity:.7}
+@media(max-width:560px){.topbar-actions{gap:6px}.admin-login-link{min-height:32px;padding:0 8px;font-size:9px}.table-pill{padding:7px 9px;font-size:10px}}

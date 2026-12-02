@@ -1,0 +1,24 @@
+.customer-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:14px}
+.customer-fields label{display:grid;gap:6px;color:#62584e;font-size:10px;font-weight:750}
+.customer-fields label span{color:#9c9286;font-weight:500}
+.customer-fields input{width:100%;min-height:41px;padding:10px 11px;border:1px solid #e9e1d5;border-radius:10px;background:#fffdf9;color:#292524;font-size:11px;outline:none}
+.customer-fields input:focus{border-color:#e9a64e;box-shadow:0 0 0 3px #f59e0b16}
+.orders-table{min-width:1160px}
+.orders-table td{vertical-align:top}
+.orders-table td>small{display:block;margin-top:4px;color:#8b8177;font-size:10px}
+.orders-table code{font-size:10px;color:#8a5a2d}
+.order-items-details{min-width:105px}
+.order-items-details summary{cursor:pointer;color:#a6530c;font-size:10px;font-weight:750;border-radius:4px;outline:none}
+.order-items-details summary:focus-visible{outline:2px solid #e85d04;outline-offset:3px}
+.order-items-details ul{min-width:205px;margin:8px 0 0;padding:9px;list-style:none;border:1px solid #eee5d9;border-radius:9px;background:#fffdf9}
+.order-items-details li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid #f1ece6;color:#675d52;font-size:10px}
+.order-items-details li:last-child{border-bottom:0}
+.order-items-details li b{white-space:nowrap;color:#342c25}
+.order-items-details li span small{margin-top:3px;font-size:9px}
+.order-status{display:inline-flex;padding:5px 8px;border-radius:20px;background:#fff3df;color:#9e5a13;font-size:9px;font-weight:800;white-space:nowrap}
+.status-completed{background:#eaf5e7;color:#467343}
+.status-cancelled{background:#fbeceb;color:#a24b45}
+.complete-order-btn{min-width:92px;padding:7px 9px;border:1px solid #d8e8d2;border-radius:8px;background:#f1f8ed;color:#477540;font-size:10px;font-weight:750;white-space:nowrap}
+.complete-order-btn:hover:not(:disabled){background:#e5f1df}
+.complete-order-btn:disabled{cursor:wait;opacity:.6}
+@media(max-width:560px){.customer-fields{grid-template-columns:1fr}}

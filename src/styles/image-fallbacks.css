@@ -1,0 +1,6 @@
+.hero-art-fallback{display:grid;place-items:center;width:min(100%,260px);aspect-ratio:1;border:8px solid #ffffff20;border-radius:50% 50% 46% 48%;background:radial-gradient(circle at 35% 30%,#d87e32,#8f4314 70%);box-shadow:0 20px 55px #0005;color:#ffe0ad;transform:rotate(5deg)}
+@media(max-width:800px){.hero-art-fallback{width:min(100%,210px)}}
+@media(max-width:560px){.hero-art-fallback{width:min(100%,175px)}}
+.food-photo{height:auto;aspect-ratio:1/1}
+.food-photo img{object-fit:contain}
+.food-card:hover .food-photo img{transform:none}
