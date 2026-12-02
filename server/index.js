@@ -40,6 +40,9 @@ const pool = mysql.createPool({
   database: process.env.DB_NAME || 'smart_dine',
   user: process.env.DB_USER || 'root',
   password: process.env.DB_PASSWORD || '',
+  ssl: process.env.DB_HOST
+    ? { minVersion: 'TLSv1.2' }
+    : undefined,
   waitForConnections: true,
   connectionLimit: 10,
   decimalNumbers: true
